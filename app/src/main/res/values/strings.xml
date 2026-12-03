@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">College Slideshow</string>
+    <string name="app_title">College Team Gallery</string>
+
+    <string name="team_florida">University of Florida Gators</string>
+    <string name="team_st_johns">St. John\'s Red Storm</string>
+    <string name="team_texas_tech">Texas Tech Red Raiders</string>
+    <string name="team_minnesota">Minnesota Golden Gophers</string>
+    <string name="team_memphis">Memphis Tigers</string>
+    <string name="team_missouri">Missouri Tigers</string>
+    <string name="team_kansas">Kansas Jayhawks</string>
+    <string name="team_uconn">UConn Huskies</string>
+    <string name="team_oklahoma">Oklahoma Sooners</string>
+    <string name="team_arkansas">Arkansas Razorbacks</string>
+
+    <string name="team_count">%1$d teams</string>
+    <string name="image_number">Image %1$d</string>
+</resources>
